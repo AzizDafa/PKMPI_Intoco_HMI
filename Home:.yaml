@@ -1,0 +1,84 @@
+# Ini adalah struktur UI LVGL
+
+Home:
+  Opsi (Dalam Menu):
+    - Temper:
+        - (Jenis² Cokelat):
+            - Konfirmasi
+        - Kembali ke opsi
+    - Preheat:
+        - (Jenis² Cokelat):
+            - Konfirmasi
+        - Kembali ke opsi
+    - Setelan:
+        - Parameter temper:
+            - (Jenis² Cokelat):
+                - Temperatur pemanasan pertama (°C)                                 #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+                - Temperatur pendinginan (°C)                                       #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+                - Temperatur pemanasan kedua (°C)                                   #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+                - Durasi penahanan panas (detik)                                    #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+                - Durasi penahanan dingin (detik)                                   #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+                - Durasi penahanan akhir (detik)                                    #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh) 
+                - Temperatur transisi metode pendinginan (°C di atas suhu ruangan)  #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+                - Simpan Pengaturan:
+                    - Konfirmasi
+                - Kembali
+            - Tambahkan Jenis Cokelat
+                - Masukkan Nama Jenis Cokelat                                       #masuk ke widget keyboard untuk mengetik nama jenis cokelat, beserta tombol enter dan tombol batal
+            - Hapus Jenis Cokelat:
+                - (Jenis² Cokelat):
+                    - Konfirmasi
+            - Kembali
+        - Performa:
+            - Arus Peltier (A)                                                      #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+            - Kecepatan Kipas (%)                                                   #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+            - Simpan Pengaturan:
+                - Konfirmasi
+            - Reset Pengaturan:
+                - Konfirmasi
+            - Kembali
+        - Kecerahan Layar                                                           #tidak perlu konfirmasi, langsung terapkan secara real time
+        - Layar Sentuh
+        - Peredupan Otomatis:
+            - Kecerahan Peredupan (%)                                               #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+            - Kecepatan Kipas (%)                                                   #enter untuk mengubah, enter lagi untuk menyimpan sementara sebelum konfirmasi(atau tombol ok pada layar sentuh)
+            - Redup Setelah (detik)
+            - Simpan Pengaturan:
+                - Konfirmasi
+            - Kembali
+        - Kembali ke opsi
+    - Kendali Manual:
+        - Tahan / berhenti menahan temperatur:                                      #cukup enter untuk mengubah status toggle dan otomatis langsung meminta konfirmasi
+            - Konfirmasi dan terapkan
+        - Atur temperatur:                                                          #enter untuk mengubah, enter lagi untuk meminta konfirmasi
+            - Konfirmasi dan terapkan
+        - Nyalakan / matikan mixer:                                                 #cukup enter untuk mengubah status toggle dan otomatis langsung meminta konfirmasi
+            - Konfirmasi dan terapkan
+        - Atur kecepatan kipas:                                                     #enter untuk mengubah, enter lagi untuk meminta konfirmasi
+            - Konfirmasi dan terapkan
+        - Kembali ke opsi
+    - Hentikan Proses Tempering:
+        - Konfirmasi
+    - Troubleshoot:
+        - Restart Prosesor Utama:
+            - Konfirmasi                                                            #Hard restart melalui pin run fisik
+        - Restart Prosesor Layar:
+            - Konfirmasi
+        - Kembali ke opsi
+    - Tentang:                                                                      #Berisi logo dan teks yang akan disusul belakangan
+        - Buku Pedoman Mitra                                                        #Berisi teks yang akan disusul belakangan
+    - Kembali ke Home
+  Grafik (Dalam Tabview):
+    - Grafik Temperatur
+    - Grafik Arus Peltier
+    - Grafik Kecepatan Kipas
+    - Kembali ke Home
+  Riwayat:
+    - Riwayat Proses
+    - Riwayat Alarm
+    - Kembali ke Home
+
+# Ini adalah struktur UI LVGL
+# Grafik berupa tileview dari home
+# Home screen menampilkan semua informasi penting
+# (Jenis² Cokelat)adalah daftar jenis cokelat yang parameternya tersimpan
